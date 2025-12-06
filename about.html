@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Nano Ceramic 9H</title>
+    <meta name="description" content="Learn about Nano Ceramic 9H, our journey since 2015, and our mission to provide world-class nanotechnology surface protection solutions.">
+    
+    <!-- Google Fonts: Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Configuration (Same as Home Page) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B1B32',    
+                            light: '#1B2C45',   
+                            yellow: '#F4E04D',  
+                            yellowHover: '#E5D03C',
+                            gray: '#8892B0'
+                        }
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right, rgba(11, 27, 50, 0.95), rgba(11, 27, 50, 0.8)), url('https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')",
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-white antialiased overflow-x-hidden font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-brand-dark/95 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-10 h-10 bg-brand-yellow rounded flex items-center justify-center text-brand-dark font-bold text-xl">
+                        9H
+                    </div>
+                    <span class="font-bold text-xl tracking-wide text-white">NANO CERAMIC</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-brand-yellow transition-colors text-sm font-semibold uppercase tracking-wider">Home</a>
+                    <a href="index.html#products" class="text-gray-300 hover:text-brand-yellow transition-colors text-sm font-semibold uppercase tracking-wider">Products</a>
+                    <a href="about.html" class="text-brand-yellow transition-colors text-sm font-bold uppercase tracking-wider">About</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-brand-yellow transition-colors text-sm font-semibold uppercase tracking-wider">Contact</a>
+                    <a href="tel:+919324012933" class="bg-brand-yellow hover:bg-brand-yellowHover text-brand-dark px-6 py-2.5 rounded font-bold text-sm transition-all shadow-lg">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-brand-yellow focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-light border-t border-white/10 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="index.html" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-brand-yellow rounded-md">Home</a>
+                <a href="index.html#products" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-brand-yellow rounded-md">Products</a>
+                <a href="about.html" class="block px-3 py-3 text-base font-medium text-brand-yellow bg-white/5 rounded-md">About</a>
+                <a href="index.html#contact" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-brand-yellow rounded-md">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="relative pt-40 pb-20 bg-hero-pattern bg-cover bg-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in-up">
+            <span class="text-brand-yellow font-bold tracking-widest uppercase text-sm mb-4 block">Our Journey</span>
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">Pioneering Nanotechnology <br/> Since 2015</h1>
+            <p class="text-lg text-gray-300 max-w-2xl mx-auto">
+                We are research-driven innovators dedicated to creating sustainable, high-performance coating solutions that protect assets and optimize energy.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <section class="py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Image Composition -->
+                <div class="relative">
+                    <div class="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Laboratory Research" class="w-full h-full object-cover">
+                        <!-- Floating Stat -->
+                        <div class="absolute bottom-6 right-6 bg-brand-yellow p-6 rounded-lg shadow-xl text-brand-dark">
+                            <div class="text-4xl font-bold">15+</div>
+                            <div class="text-sm font-bold uppercase">Years Experience</div>
+                        </div>
+                    </div>
+                    <!-- Decorative Circle -->
+                    <div class="absolute -top-10 -left-10 w-40 h-40 bg-brand-light rounded-full -z-10 opacity-50"></div>
+                </div>
+
+                <!-- Text Content -->
+                <div class="space-y-8">
+                    <div>
+                        <h2 class="text-3xl font-bold text-white mb-4">Research & Development at Core</h2>
+                        <div class="h-1 w-20 bg-brand-yellow mb-6"></div>
+                        <p class="text-gray-400 leading-relaxed mb-4">
+                            Operational since 2015, Nano Ceramic 9H has been at the forefront of surface protection technology. We don't just sell products; we research and develop our own proprietary solutions designed specifically for the harsh environmental conditions faced by solar plants and vehicles.
+                        </p>
+                        <p class="text-gray-400 leading-relaxed">
+                            Our passion is to add value to human life using Nanotechnology. Whether it's increasing the efficiency of a solar power plant or protecting a luxury vehicle from corrosion, our solutions are engineered for excellence.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+                        <div class="bg-brand-light p-4 rounded-lg border-l-4 border-brand-yellow">
+                            <h4 class="font-bold text-white text-lg">Eco-Friendly</h4>
+                            <p class="text-sm text-gray-400 mt-1">Sustainable solutions free from harmful fluorocarbons.</p>
+                        </div>
+                        <div class="bg-brand-light p-4 rounded-lg border-l-4 border-brand-yellow">
+                            <h4 class="font-bold text-white text-lg">Value Driven</h4>
+                            <p class="text-sm text-gray-400 mt-1">Minimizing maintenance costs while maximizing lifespan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Strip -->
+    <section class="py-20 bg-brand-light relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-brand-yellow to-transparent opacity-30"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-white mb-8">Our Mission</h2>
+                <p class="text-xl text-gray-300 font-light leading-relaxed">
+                    "To provide World Class Solutions for water and dust repellence. We aim to keep every surface—be it solar panels, fabrics, or automobiles—clean, dirt-free, and easy to maintain through the power of advanced nano-coating technology."
+                </p>
+                <div class="mt-8 flex justify-center gap-2">
+                    <i class="fas fa-circle text-[8px] text-brand-yellow"></i>
+                    <i class="fas fa-circle text-[8px] text-brand-yellow/50"></i>
+                    <i class="fas fa-circle text-[8px] text-brand-yellow/30"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Verticals -->
+    <section class="py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white">Industries We Serve</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-brand-light p-8 rounded-2xl hover:bg-white/5 transition-colors border border-white/5 group">
+                    <div class="w-16 h-16 bg-brand-yellow/10 rounded-full flex items-center justify-center text-brand-yellow mb-6 group-hover:bg-brand-yellow group-hover:text-brand-dark transition-all">
+                        <i class="fas fa-solar-panel text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Solar Energy</h3>
+                    <p class="text-gray-400 text-sm">
+                        Enhancing energy generation through "Solar Glass Shield", a super-hydrophobic coating that keeps panels clean and efficient.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-brand-light p-8 rounded-2xl hover:bg-white/5 transition-colors border border-white/5 group">
+                    <div class="w-16 h-16 bg-brand-yellow/10 rounded-full flex items-center justify-center text-brand-yellow mb-6 group-hover:bg-brand-yellow group-hover:text-brand-dark transition-all">
+                        <i class="fas fa-car-side text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Automotive</h3>
+                    <p class="text-gray-400 text-sm">
+                        Providing showroom-quality finishes with 9H Ceramic Coatings that resist scratches, UV damage, and chemical erosion.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-brand-light p-8 rounded-2xl hover:bg-white/5 transition-colors border border-white/5 group">
+                    <div class="w-16 h-16 bg-brand-yellow/10 rounded-full flex items-center justify-center text-brand-yellow mb-6 group-hover:bg-brand-yellow group-hover:text-brand-dark transition-all">
+                        <i class="fas fa-hotel text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Hospitality & Home</h3>
+                    <p class="text-gray-400 text-sm">
+                        Solutions like Fabriguard for textiles and Shower Glass Shield to prevent hard water stains, easing maintenance for hotels and homes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as Index) -->
+    <footer class="bg-brand-dark pt-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="space-y-6">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 bg-brand-yellow rounded flex items-center justify-center text-brand-dark font-bold">9H</div>
+                        <span class="font-bold text-xl text-white">NANO CERAMIC</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Pioneering nanotechnology solutions for a cleaner, more efficient world.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded bg-white/5 hover:bg-brand-yellow hover:text-brand-dark flex items-center justify-center transition-all text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded bg-white/5 hover:bg-brand-yellow hover:text-brand-dark flex items-center justify-center transition-all text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded bg-white/5 hover:bg-brand-yellow hover:text-brand-dark flex items-center justify-center transition-all text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-brand-yellow transition-colors">Home</a></li>
+                        <li><a href="index.html#products" class="hover:text-brand-yellow transition-colors">Products</a></li>
+                        <li><a href="about.html" class="hover:text-brand-yellow transition-colors">About Us</a></li>
+                        <li><a href="index.html#contact" class="hover:text-brand-yellow transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Products -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Our Products</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-brand-yellow transition-colors">Solar Glass Shield</a></li>
+                        <li><a href="#" class="hover:text-brand-yellow transition-colors">9H Body Coating</a></li>
+                        <li><a href="#" class="hover:text-brand-yellow transition-colors">Fabriguard</a></li>
+                        <li><a href="#" class="hover:text-brand-yellow transition-colors">Shower Glass Shield</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Get In Touch</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-brand-yellow mt-1"></i>
+                            <span>Krishna Kanhaiya CHS, Plot No 21, Sect 8, Airoli Navi Mumbai 400708</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-brand-yellow"></i>
+                            <span>+91 93240 12933</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-brand-yellow"></i>
+                            <span>sales@nanoceramic-9h.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 py-8 text-center md:text-left">
+                <p class="text-gray-500 text-sm">© 2024 Nano Ceramic 9H. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Nano Ceramic 9H</title>
+    <meta name="description" content="Get in touch with Nano Ceramic 9H for premium coating solutions. Visit us in Navi Mumbai or contact us for a quote today.">
+    
+    <!-- Google Fonts: Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Configuration (Same as Home Page) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B1B32',    
+                            light: '#1B2C45',   
+                            yellow: '#F4E04D',  
+                            yellowHover: '#E5D03C',
+                            gray: '#8892B0'
+                        }
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right, rgba(11, 27, 50, 0.95), rgba(11, 27, 50, 0.8)), url('https://images.unsplash.com/photo-1596524430615-b46475ddff6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')",
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-white antialiased overflow-x-hidden font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-brand-dark/95 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-10 h-10 bg-brand-yellow rounded flex items-center justify-center text-brand-dark font-bold text-xl">
+                        9H
+                    </div>
+                    <span class="font-bold text-xl tracking-wide text-white">NANO CERAMIC</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-brand-yellow transition-colors text-sm font-semibold uppercase tracking-wider">Home</a>
+                    <a href="index.html#products" class="text-gray-300 hover:text-brand-yellow transition-colors text-sm font-semibold uppercase tracking-wider">Products</a>
+                    <a href="about.html" class="text-gray-300 hover:text-brand-yellow transition-colors text-sm font-semibold uppercase tracking-wider">About</a>
+                    <a href="contact.html" class="text-brand-yellow transition-colors text-sm font-bold uppercase tracking-wider">Contact</a>
+                    <a href="tel:+919324012933" class="bg-brand-yellow hover:bg-brand-yellowHover text-brand-dark px-6 py-2.5 rounded font-bold text-sm transition-all shadow-lg">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-brand-yellow focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-light border-t border-white/10 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="index.html" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-brand-yellow rounded-md">Home</a>
+                <a href="index.html#products" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-brand-yellow rounded-md">Products</a>
+                <a href="about.html" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-brand-yellow rounded-md">About</a>
+                <a href="contact.html" class="block px-3 py-3 text-base font-medium text-brand-yellow bg-white/5 rounded-md">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="relative pt-40 pb-20 bg-hero-pattern bg-cover bg-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in-up">
+            <span class="text-brand-yellow font-bold tracking-widest uppercase text-sm mb-4 block">Get In Touch</span>
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">We'd Love to Hear From You</h1>
+            <p class="text-lg text-gray-300 max-w-2xl mx-auto">
+                Whether you have a question about our products, need a demo, or want to partner with us, our team is ready to answer all your questions.
+            </p>
+        </div>
+    </header>
+
+    <!-- Contact Cards -->
+    <section class="py-16 bg-brand-dark relative -mt-10 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Phone -->
+                <div class="bg-brand-light p-8 rounded-xl shadow-card border border-white/5 text-center group hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-brand-yellow/10 rounded-full flex items-center justify-center text-brand-yellow mx-auto mb-6 group-hover:bg-brand-yellow group-hover:text-brand-dark transition-colors">
+                        <i class="fas fa-phone-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Call Us</h3>
+                    <p class="text-gray-400 text-sm mb-4">Mon-Sat from 9am to 6pm.</p>
+                    <a href="tel:+919324012933" class="text-brand-yellow font-bold hover:text-white transition-colors">+91 93240 12933</a><br>
+                    <a href="tel:+919892373372" class="text-brand-yellow font-bold hover:text-white transition-colors">+91 98923 73372</a>
+                </div>
+
+                <!-- Email -->
+                <div class="bg-brand-light p-8 rounded-xl shadow-card border border-white/5 text-center group hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-brand-yellow/10 rounded-full flex items-center justify-center text-brand-yellow mx-auto mb-6 group-hover:bg-brand-yellow group-hover:text-brand-dark transition-colors">
+                        <i class="fas fa-envelope text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Email Us</h3>
+                    <p class="text-gray-400 text-sm mb-4">For sales and general inquiries.</p>
+                    <a href="mailto:sales@nanoceramic-9h.com" class="text-brand-yellow font-bold hover:text-white transition-colors">sales@nanoceramic-9h.com</a>
+                </div>
+
+                <!-- Location -->
+                <div class="bg-brand-light p-8 rounded-xl shadow-card border border-white/5 text-center group hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-brand-yellow/10 rounded-full flex items-center justify-center text-brand-yellow mx-auto mb-6 group-hover:bg-brand-yellow group-hover:text-brand-dark transition-colors">
+                        <i class="fas fa-map-marker-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Visit Us</h3>
+                    <p class="text-gray-400 text-sm mb-4">Come say hello at our office.</p>
+                    <p class="text-gray-300 text-sm">Krishna Kanhaiya CHS, Plot No 21,<br>Sect 8, Airoli Navi Mumbai 400708</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form & Map Section -->
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-6">Send us a Message</h2>
+                    <p class="text-gray-400 mb-8">Fill out the form below and we'll get back to you as soon as possible.</p>
+                    
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Full Name</label>
+                                <input type="text" id="name" class="w-full bg-brand-dark border border-white/10 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-yellow transition-colors" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email Address</label>
+                                <input type="email" id="email" class="w-full bg-brand-dark border border-white/10 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-yellow transition-colors" placeholder="john@example.com">
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-300 mb-2">Phone Number</label>
+                                <input type="tel" id="phone" class="w-full bg-brand-dark border border-white/10 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-yellow transition-colors" placeholder="+91 98765 43210">
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-gray-300 mb-2">Subject</label>
+                                <select id="subject" class="w-full bg-brand-dark border border-white/10 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-yellow transition-colors">
+                                    <option>General Inquiry</option>
+                                    <option>Solar Solutions</option>
+                                    <option>Automotive Coating</option>
+                                    <option>Industrial Solutions</option>
+                                    <option>Partnership</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Your Message</label>
+                            <textarea id="message" rows="5" class="w-full bg-brand-dark border border-white/10 rounded px-4 py-3 text-white focus:outline-none focus:border-brand-yellow transition-colors" placeholder="How can we help you?"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full md:w-auto bg-brand-yellow text-brand-dark font-bold py-4 px-10 rounded hover:bg-brand-yellowHover transition-all transform hover:-translate-y-1 shadow-lg">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Google Map -->
+                <div class="h-full min-h-[400px] rounded-2xl overflow-hidden border border-white/10 shadow-2xl relative">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.734676451676!2d72.99346791490184!3d19.15793408704253!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7bf4d93700001%3A0x6d11e5695029584d!2sKrishna%20Kanhaiya%20CHS%2C%20Sector%208%2C%20Airoli%2C%20Navi%20Mumbai%2C%20Maharashtra%20400708!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        class="absolute inset-0 grayscale hover:grayscale-0 transition-all duration-500">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as Index) -->
+    <footer class="bg-brand-dark pt-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="space-y-6">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 bg-brand-yellow rounded flex items-center justify-center text-brand-dark font-bold">9H</div>
+                        <span class="font-bold text-xl text-white">NANO CERAMIC</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Pioneering nanotechnology solutions for a cleaner, more efficient world.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded bg-white/5 hover:bg-brand-yellow hover:text-brand-dark flex items-center justify-center transition-all text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded bg-white/5 hover:bg-brand-yellow hover:text-brand-dark flex items-center justify-center transition-all text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded bg-white/5 hover:bg-brand-yellow hover:text-brand-dark flex items-center justify-center transition-all text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-brand-yellow transition-colors">Home</a></li>
+                        <li><a href="index.html#products" class="hover:text-brand-yellow transition-colors">Products</a></li>
+                        <li><a href="about.html" class="hover:text-brand-yellow transition-colors">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-brand-yellow transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Products -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Our Products</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-brand-yellow transition-colors">Solar Glass Shield</a></li>
+                        <li><a href="#" class="hover:text-brand-yellow transition-colors">9H Body Coating</a></li>
+                        <li><a href="#" class="hover:text-brand-yellow transition-colors">Fabriguard</a></li>
+                        <li><a href="#" class="hover:text-brand-yellow transition-colors">Shower Glass Shield</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Get In Touch</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-brand-yellow mt-1"></i>
+                            <span>Krishna Kanhaiya CHS, Plot No 21, Sect 8, Airoli Navi Mumbai 400708</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-brand-yellow"></i>
+                            <span>+91 93240 12933</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-brand-yellow"></i>
+                            <span>sales@nanoceramic-9h.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 py-8 text-center md:text-left">
+                <p class="text-gray-500 text-sm">© 2024 Nano Ceramic 9H. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
